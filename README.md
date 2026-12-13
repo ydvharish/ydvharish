@@ -4,6 +4,14 @@ I work on LLM training and evaluation. When a model changes, I want to know whic
 
 **[Try InterviewOS AI](https://interviewos-ai.hari241454.workers.dev/)** · [Browse my repositories](https://github.com/ydvharish?tab=repositories)
 
+### Frontier AI work
+
+- **Frontier LLM evaluation** — I run coding agents on the same tasks in isolated sandboxes and score their patches against repeatable tests.
+- **Agentic coding systems** — I build pipelines where agents run their code, inspect a failing test, revise the patch and try again.
+- **AI infrastructure** — I package benchmarks in containers with pinned dependencies so a task can be replayed under the same conditions.
+- **Benchmark engineering** — I check task and test quality across large datasets and flag overlaps that could leak evaluation examples into training.
+- **Open-source AI tooling** — I build tools like Paired Eval and Retrieval Scorecard so developers can trace a change in score back to the prompt or document behind it.
+
 ### Selected projects
 
 | Project | What you can try |
