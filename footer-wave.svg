@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 64" preserveAspectRatio="none">
+  <defs><linearGradient id="tide"><stop stop-color="#afa4ee"/><stop offset=".55" stop-color="#7779b8"/><stop offset="1" stop-color="#345169"/></linearGradient></defs>
+  <path d="M0 12 C165 54 256 1 420 22 S752 45 960 6 V64 H0Z" fill="#d8d2f3"/>
+  <path d="M0 34 C183 62 334 10 498 26 S763 52 960 15 V64 H0Z" fill="url(#tide)"/>
+  <path d="M0 52 Q167 73 366 45 T722 45 T960 34 V64 H0Z" fill="#17283c" opacity=".28"/>
+</svg>

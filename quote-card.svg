@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 156" role="img" aria-labelledby="title">
+  <title id="title">Both runs passed two out of three prompts. Only one passed the date question. From the Paired Eval project notes.</title>
+  <rect width="760" height="156" rx="12" fill="#192539"/>
+  <rect x="28" y="28" width="4" height="98" rx="2" fill="#9d95ed"/>
+  <g font-family="Georgia,serif" font-size="28" fill="#eff4fa">
+    <text x="52" y="61">“Both runs passed two out of three prompts.</text>
+    <text x="52" y="98">Only one passed the date question.”</text>
+  </g>
+  <text x="54" y="131" fill="#9fd9cf" font-family="Helvetica,Arial,sans-serif" font-size="13" letter-spacing="2">PAIRED EVAL · FIELD NOTES</text>
+</svg>

@@ -16,6 +16,26 @@ I work on LLM training and evaluation. When a model changes, I want to know whic
 
 `Python` for evaluation scripts · `JavaScript` for browser apps · `Git` for reproducible comparisons · `Cloudflare Workers + D1` for InterviewOS
 
-### A question behind the work
+### 🐍 Contribution Snake
 
-Two runs can have the same pass rate and fail on completely different prompts. The example in [Paired Eval](https://github.com/ydvharish/paired-eval) shows exactly that case.
+<img src="https://raw.githubusercontent.com/ydvharish/ydvharish/main/assets/contribution-snake.svg" width="100%" alt="A violet snake collecting days from Harish Yadav's GitHub contribution calendar" />
+
+### ✍️ Writing
+
+Short engineering notes with examples you can reproduce.
+
+- [**Two models passed the same number of prompts. Which answers changed?**](https://github.com/ydvharish/ydvharish/blob/main/field-notes.md#two-models-one-pass-rate) — a paired comparison that reveals a regression.
+- [**What does the third retrieval result buy you?**](https://github.com/ydvharish/ydvharish/blob/main/field-notes.md#the-third-retrieval-result) — an example where recall improves while reciprocal rank stays flat.
+- [**When should a voice interview submit an answer?**](https://github.com/ydvharish/ydvharish/blob/main/field-notes.md#when-a-speaker-pauses) — testing silence, time limits and device interruptions separately.
+
+<p align="center"><img src="https://raw.githubusercontent.com/ydvharish/ydvharish/main/quote-card.svg" width="82%" alt="Both runs passed two out of three prompts. Only one passed the date question. From the Paired Eval project notes." /></p>
+
+<p align="center">
+  <a href="https://github.com/ydvharish?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-24354b?style=flat-square" alt="GitHub repositories" /></a>
+  <a href="https://www.linkedin.com/in/harish-yadav-5b7475253/"><img src="https://img.shields.io/badge/LinkedIn-Harish%20Yadav-0a66c2?style=flat-square" alt="Harish Yadav on LinkedIn" /></a>
+  <a href="mailto:hari241454@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-a4443e?style=flat-square" alt="Email Harish Yadav" /></a>
+  <a href="https://github.com/ydvharish/ydvharish/blob/main/field-notes.md"><img src="https://img.shields.io/badge/Writing-Field%20notes-6656aa?style=flat-square" alt="Read field notes" /></a>
+  <a href="https://interviewos-ai.hari241454.workers.dev/"><img src="https://img.shields.io/badge/InterviewOS-Live%20demo-21645f?style=flat-square" alt="Try InterviewOS AI" /></a>
+</p>
+
+<img src="https://raw.githubusercontent.com/ydvharish/ydvharish/main/footer-wave.svg" width="100%" alt="" />
