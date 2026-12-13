@@ -1,0 +1,50 @@
+name: Refresh contribution snake
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/contribution-snake.yml']
+permissions:
+  contents: read
+concurrency:
+  group: profile-contribution-snake
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ydvharish
+          outputs: |
+            dist/contribution-snake.svg?color_snake=#7063dc&color_dots=#e8ebf0,#d6d1ff,#b1a7f5,#9185ed,#6558c9
+      - uses: actions/upload-artifact@v4
+        with:
+          name: contribution-snake
+          path: dist/contribution-snake.svg
+          if-no-files-found: error
+          retention-days: 1
+  publish:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: contribution-snake
+          path: assets
+      - name: Publish updated animation
+        run: |
+          git add assets/contribution-snake.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh contribution calendar animation'
+          git pull --rebase origin main
+          git push origin HEAD:main
