@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://harish-yadav-portfolio-three.vercel.app/">
-    <img src="https://raw.githubusercontent.com/ydvharish/ydvharish/main/header.svg?v=2" width="100%" alt="Harish Yadav — Software Engineer, AI infrastructure and evaluation" />
+    <img src="./profile-hero.svg" width="100%" alt="Harish Yadav — Software Engineer, AI infrastructure and evaluation" />
   </a>
 </p>
 

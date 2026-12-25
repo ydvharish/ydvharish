@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292" role="img" aria-labelledby="title desc">
+  <title id="title">Harish Yadav — AI infrastructure and evaluation</title>
+  <desc id="desc">Charcoal and lavender banner with a branching evaluation signal diagram.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#151519"/><stop offset=".58" stop-color="#17161d"/><stop offset="1" stop-color="#212032"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#a18af8" stop-opacity=".18"/><stop offset="1" stop-color="#a18af8" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#c5b5ff" opacity=".16"/></pattern>
+    <clipPath id="clip"><rect width="1200" height="292" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="292" fill="url(#bg)"/>
+    <ellipse cx="925" cy="138" rx="400" ry="235" fill="url(#glow)"/>
+    <rect x="694" width="506" height="292" fill="url(#grid)" opacity=".7"/>
+    <path d="M0 288H1200" stroke="#9b87f5" stroke-opacity=".6" stroke-width="4"/>
+    <g font-family="Arial,Helvetica,sans-serif">
+      <text x="58" y="54" fill="#baa9ff" font-size="15" font-weight="600" letter-spacing="4">SOFTWARE ENGINEER</text>
+      <text x="54" y="138" fill="#f3f0f7" font-size="76" font-weight="700" letter-spacing="-4">Harish Yadav<tspan fill="#b3a0ff">.</tspan></text>
+      <text x="58" y="185" fill="#c6c2d2" font-size="27">AI infrastructure &amp; evaluation</text>
+      <text x="58" y="235" fill="#918da4" font-size="17" letter-spacing=".5">Coding agents  ·  Benchmarks  ·  Model trajectories</text>
+    </g>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M736 183H805L851 115H910L950 72H998L1046 115H1124" stroke="#b6a7ff" stroke-width="2.7" opacity=".86"/>
+      <path d="M805 183L852 210H919L950 164H1001L1046 115" stroke="#7667bd" stroke-dasharray="5 7" stroke-width="2.2" opacity=".8"/>
+      <path d="M851 115L895 160H949" stroke="#737086" stroke-width="1.7" stroke-dasharray="4 7"/>
+      <g fill="#201e2d" stroke="#c0afff" stroke-width="2.3">
+        <circle cx="805" cy="183" r="6"/><circle cx="851" cy="115" r="6"/><circle cx="950" cy="72" r="6"/>
+        <circle cx="1046" cy="115" r="9"/><circle cx="919" cy="210" r="5"/>
+      </g>
+      <circle cx="1046" cy="115" r="20" stroke="#b5a6f9" opacity=".22"/>
+      <circle cx="1046" cy="115" r="31" stroke="#b5a6f9" opacity=".11"/>
+    </g>
+    <g font-family="monospace" fill="#aba5bc" font-size="12" letter-spacing="1.1">
+      <text x="739" y="163">TASK</text><text x="833" y="95">TRACE</text><text x="960" y="52">VERIFY</text>
+      <text x="1068" y="97">EVIDENCE</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="291" rx="19.5" fill="none" stroke="#3b3847" stroke-width="1"/>
+</svg>
