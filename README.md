@@ -1,47 +1,73 @@
-<img src="https://raw.githubusercontent.com/ydvharish/ydvharish/main/header.svg" width="100%" alt="Harish Yadav · LLM evaluation and applied AI" />
+<p align="center">
+  <a href="https://harish-yadav-portfolio-three.vercel.app/">
+    <img src="https://raw.githubusercontent.com/ydvharish/ydvharish/main/header.svg?v=2" width="100%" alt="Harish Yadav — Software Engineer, AI infrastructure and evaluation" />
+  </a>
+</p>
 
-<h2 align="center">Frontier LLM evaluation &amp; agentic coding systems</h2>
+<h2 align="center">Making AI measurable.</h2>
 
-<p align="center">I build reproducible tests for coding agents and trace changes in model scores back to individual tasks.</p>
+<p align="center">Software Engineer focused on frontier LLM evaluation, coding agents, long-horizon benchmarks and reproducible AI infrastructure.</p>
 
 <p align="center">
-  <a href="https://github.com/ydvharish?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/GitHub-Repositories-26334a?style=flat-square&amp;logo=github" /></a>
-  <a href="https://www.linkedin.com/in/harish-yadav-5b7475253/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square" /></a>
-  <a href="mailto:hari241454@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-a4443e?style=flat-square" /></a>
-  <a href="https://interviewos-ai.hari241454.workers.dev/"><img alt="Try InterviewOS AI" src="https://img.shields.io/badge/InterviewOS-Live%20demo-21645f?style=flat-square" /></a>
+  <a href="https://harish-yadav-portfolio-three.vercel.app/"><img alt="View portfolio" src="https://img.shields.io/badge/PORTFOLIO-Live%20site-9b87f5?style=for-the-badge&amp;logo=vercel&amp;logoColor=white&amp;labelColor=20202a" /></a>
+  <a href="https://github.com/ydvharish/harish-yadav-portfolio"><img alt="Portfolio source code" src="https://img.shields.io/badge/SOURCE-Portfolio-45445a?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
 </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/harish-yadav-5b7475253/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square" /></a>
+  <a href="mailto:hari241454@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-6d5db3?style=flat-square" /></a>
+  <a href="https://github.com/ydvharish?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/GitHub-Repositories-23232a?style=flat-square&amp;logo=github" /></a>
+  <a href="https://harish-yadav-portfolio-three.vercel.app/resume.pdf"><img alt="Résumé" src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-635cb0?style=flat-square" /></a>
+</p>
+
+## AI infrastructure & evaluation
+
+I build repeatable evaluation environments, prepare model trajectories, and review the evidence behind an agent's score. My work covers task design, repository setup, automated verification, failure analysis, and benchmark integrity.
+
+### Selected collaborative AI projects
+
+| Project | My focus |
+| :--- | :--- |
+| **MILO** | Multi-model benchmarking, consistent workloads, comparative evaluation and trajectory review. |
+| **Long-Horizon Terminal Bench (LHT)** | Multi-stage terminal task design, isolated Docker environments, dense rewards, reference solutions and milestone verification. |
+| **SWE-EVO** | Software-evolution tasks, multi-PR evaluation, reproducible baselines and regression checks. |
+| **Kaiju / Commit0** | Candidate repository qualification, AST-based stubbing, Docker evaluation and multi-stage trajectory quality checks. |
+| **Kensei** | Multimodal and OpenClaw agent evaluation, media-dependent tasks, verifiers and outcome-focused rubrics. |
+
+**Model trajectories:** Claude Opus 5 · GPT · Gemini · GLM
+
+I construct and review trajectories across model families, covering task context, tool calls, command outputs, code changes, intermediate artifacts, recovery attempts, tests and final evidence.
+
+> Explore the [interactive portfolio](https://harish-yadav-portfolio-three.vercel.app/#work) for project details and the [evaluation workflow](https://harish-yadav-portfolio-three.vercel.app/#expertise) for a step-by-step illustration. These are high-level summaries of collaborative work; private employer repositories, datasets and actual model traces are not published.
+
+## Technical toolkit
+
+<p align="center"><img src="https://skillicons.dev/icons?i=python,js,react,docker,linux,git,githubactions,cloudflare,vercel&amp;perline=9" alt="Python, JavaScript, React, Docker, Linux, Git, GitHub Actions, Cloudflare and Vercel" /></p>
+
+| Area | Tools and techniques |
+| :--- | :--- |
+| **Evaluation & benchmark engineering** | Python, pytest, rubrics, regression checks, dense rewards, trajectory analysis |
+| **Reproducible infrastructure** | Docker, Harbor, Linux, Git, GitHub |
+| **Web & AI tooling** | JavaScript, React, HTML/CSS, SQL, GitHub Actions, Cloudflare, Vercel |
+
+## Public projects
+
+| Repository | Description |
+| :--- | :--- |
+| [**Harish Yadav Portfolio**](https://github.com/ydvharish/harish-yadav-portfolio) · [Live](https://harish-yadav-portfolio-three.vercel.app/) | Interactive portfolio with a particle portrait, evaluation workflows, benchmark showcases, and trajectory demos. GitHub-connected Vercel deployments. |
+| [**Twiggy Genie**](https://github.com/ydvharish/twiggy-genie) | Safe food-ordering agent, authenticated Streamable HTTP MCP, commerce API and reproducible evaluations. |
+| [**InterviewOS AI**](https://github.com/ydvharish/interviewos-ai) · [Live demo](https://interviewos-ai.hari241454.workers.dev/) | Interview practice with custom questions, voice answers, optional camera checks and downloadable feedback. |
+| [**Paired Eval**](https://github.com/ydvharish/paired-eval) | Compare model runs by prompt ID and inspect regressions behind changes in pass rate. |
+| [**Retrieval Scorecard**](https://github.com/ydvharish/retrieval-scorecard) | Evaluate retrieval recall and reciprocal rank, and inspect missing evidence per query. |
 
 <p align="center"><img src="https://raw.githubusercontent.com/ydvharish/ydvharish/main/evaluation-desk.webp" width="100%" alt="Illustration of an evaluation desk with a code diff and a test matrix on two monitors" /></p>
 
-### Tech stack
-
-<p align="center"><img src="https://skillicons.dev/icons?i=python,js,react,docker,linux,git,githubactions,cloudflare&amp;perline=8" alt="Python, JavaScript, React, Docker, Linux, Git, GitHub Actions and Cloudflare" /></p>
-
-Python for scoring model runs, Docker and Linux for repeatable benchmarks, and JavaScript for browser-based tools.
-
-### Frontier AI work
-
-- **Frontier LLM evaluation** — I run coding agents on the same tasks in isolated sandboxes and score their patches against repeatable tests.
-- **Agentic coding systems** — I build pipelines where agents run their code, inspect a failing test, revise the patch and try again.
-- **AI infrastructure** — I package benchmarks in containers with pinned dependencies so a task can be replayed under the same conditions.
-- **Benchmark engineering** — I check task and test quality across large datasets and flag overlaps that could leak evaluation examples into training.
-- **Open-source AI tooling** — I build tools like Paired Eval and Retrieval Scorecard so developers can trace a change in score back to the prompt or document behind it.
-
-### Selected projects
-
-| Project | What you can try |
-| --- | --- |
-| [**InterviewOS AI**](https://github.com/ydvharish/interviewos-ai) | Bring a question list, practise speaking your answers, and review the saved interview report. |
-| [**Paired Eval**](https://github.com/ydvharish/paired-eval) | Compare two model runs on the same prompts and see every regression behind the change in pass rate. |
-| [**Retrieval Scorecard**](https://github.com/ydvharish/retrieval-scorecard) | Check whether a retriever returns the relevant documents before an LLM uses them to answer. |
-
-### 🐍 Contribution Snake
+## Contribution activity
 
 <img src="https://raw.githubusercontent.com/ydvharish/ydvharish/main/assets/contribution-snake.svg" width="100%" alt="A violet snake collecting days from Harish Yadav's GitHub contribution calendar" />
 
-### ✍️ Writing
+## Engineering notes
 
-Short engineering notes with examples you can reproduce.
+Short engineering notes with reproducible examples.
 
 - [**Two models passed the same number of prompts. Which answers changed?**](https://github.com/ydvharish/ydvharish/blob/main/field-notes.md#two-models-one-pass-rate) — a paired comparison that reveals a regression.
 - [**What does the third retrieval result buy you?**](https://github.com/ydvharish/ydvharish/blob/main/field-notes.md#the-third-retrieval-result) — an example where recall improves while reciprocal rank stays flat.
@@ -50,11 +76,12 @@ Short engineering notes with examples you can reproduce.
 <p align="center"><img src="https://raw.githubusercontent.com/ydvharish/ydvharish/main/quote-card.svg" width="82%" alt="Both runs passed two out of three prompts. Only one passed the date question. From the Paired Eval project notes." /></p>
 
 <p align="center">
-  <a href="https://github.com/ydvharish?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-24354b?style=flat-square" alt="GitHub repositories" /></a>
-  <a href="https://www.linkedin.com/in/harish-yadav-5b7475253/"><img src="https://img.shields.io/badge/LinkedIn-Harish%20Yadav-0a66c2?style=flat-square" alt="Harish Yadav on LinkedIn" /></a>
-  <a href="mailto:hari241454@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-a4443e?style=flat-square" alt="Email Harish Yadav" /></a>
-  <a href="https://github.com/ydvharish/ydvharish/blob/main/field-notes.md"><img src="https://img.shields.io/badge/Writing-Field%20notes-6656aa?style=flat-square" alt="Read field notes" /></a>
-  <a href="https://interviewos-ai.hari241454.workers.dev/"><img src="https://img.shields.io/badge/InterviewOS-Live%20demo-21645f?style=flat-square" alt="Try InterviewOS AI" /></a>
+  <a href="https://harish-yadav-portfolio-three.vercel.app/">Portfolio</a> ·
+  <a href="https://github.com/ydvharish?tab=repositories">Repositories</a> ·
+  <a href="https://www.linkedin.com/in/harish-yadav-5b7475253/">LinkedIn</a> ·
+  <a href="mailto:hari241454@gmail.com">Email</a> ·
+  <a href="https://github.com/ydvharish/ydvharish/blob/main/field-notes.md">Field notes</a> ·
+  <a href="https://interviewos-ai.hari241454.workers.dev/">InterviewOS AI</a>
 </p>
 
 <img src="https://raw.githubusercontent.com/ydvharish/ydvharish/main/footer-wave.svg" width="100%" alt="" />
